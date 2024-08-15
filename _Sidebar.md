@@ -8,6 +8,14 @@ Bem-vindo à Wiki do PetFlowCloud! Use os links abaixo para navegar pelas seçõ
 ## **2. Ferramentas**
 - [Docker](https://github.com/my-final-project/documents/wiki/Docker) - configuração e execução do projeto
 
-## **3. Referências**
+## **3. User Service**
+- [Cadastrar de Usuário](https://github.com/my-final-project/documents/wiki/User-Registration)
+- [Atualizar Usuário]()
+- [Desativar Usuário]()
+- [Ativar Usuário]()
+- [Obter Usuário com filtros]()
+- [Listar Usuários com filtros]()
+
+## **4. Referências**
 - [Referências](https://github.com/my-final-project/documents/wiki/Reference) - Sites utilizados para consultas
 

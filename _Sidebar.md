@@ -16,6 +16,9 @@ Bem-vindo à Wiki do PetFlowCloud! Use os links abaixo para navegar pelas seçõ
 - [Obter Usuário com filtros]()
 - [Listar Usuários com filtros]()
 
-## **4. Referências**
+## **4. User Story**
+- [História de Usuário - Pets](https://github.com/my-final-project/documents/wiki/User-Story)
+
+## **Referências**
 - [Referências](https://github.com/my-final-project/documents/wiki/Reference) - Sites utilizados para consultas
 

@@ -19,7 +19,7 @@ Use os links abaixo para navegar pelas seções principais da documentação.
 ## **4. Avaliação**
 
 - [Rubrica de Avaliação](https://github.com/my-final-project/documents/wiki/Assessment-Rubrics)
-- [Cronograma]()
+- [Cronograma](https://github.com/my-final-project/documents/wiki/Timeline)
 
 ## **Referências**
 

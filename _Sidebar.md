@@ -21,6 +21,10 @@ Use os links abaixo para navegar pelas seções principais da documentação.
 - [Rubrica de Avaliação](https://github.com/my-final-project/documents/wiki/Assessment-Rubrics)
 - [Cronograma](https://github.com/my-final-project/documents/wiki/Timeline)
 
+## **5. Outras informações sobre a Aplicação**
+
+- [Logs utilizados na Aplicação](https://github.com/my-final-project/documents/wiki/Logs)
+
 ## **Referências**
 
 - [Referências](https://github.com/my-final-project/documents/wiki/Reference) - Sites utilizados para consultas

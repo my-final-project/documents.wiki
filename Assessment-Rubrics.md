@@ -1,14 +1,5 @@
 ## Rubricas de Avaliação
 
-**Curso**: Sistemas de Informação  
-**Projeto Final**: Implementação  
-**Professores**:  
-- Antônio David Viniski
-- Evandro Alberto Zatti
-- Kelly Rafaela Otemaier
-
-**Projeto**: Pet Flow Cloud
-
 ### Requisitos Obrigatório
 
 - O sistema possui interface gráfica separada do backend

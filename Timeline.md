@@ -1,0 +1,40 @@
+## Cronograma
+
+- **30/07/2024**
+  - Acompanhamento presencial
+  - Definição/plenajamento das Sprints 
+  - Cronograma
+- **06/08/2024**
+  - Acompanhamento do projeto
+  - Entrega definitiva/planejamento das Sprints - cronograma - individual
+- **13/08/2024**
+  - Acompanhamento do projeto
+  - Definição dos relatórios - análise de dados do sistema
+- **20/08/2024**
+  - Acompanhamento do projeto
+- **27/08/2024**
+  - Acompanhamento do projeto - Avaliação/Ajuste no Cronograma
+- **03/09/2024**
+  - Acompanhamento do projeto
+- **10/09/2024**
+  - Acompanhamento - Avaliação Parcial
+- **17/09/2024**
+  - Acompanhamento - Avaliação Parcial
+- **24/09/2024**
+  - Acompanhamento do projeto
+- **01/10/2024**
+  - Acompanhamento do projeto - Avaliação/Ajuste no Cronograma
+- **08/10/2024**
+  - Acompanhamento do projeto
+- **15/10/2024**
+  - Acompanhamento do projeto
+- **22/10/2024**
+  - Acompanhamento do projeto - Avaliação/Ajuste no Cronograma
+- **29/10/2024**
+  - Somativa - Prova Objetiva
+- **05/11/2024**
+  - Defesa de Código - Individual
+- **12/11/2024**
+  - Defesa de Código - Individual
+- **19/11/2024**
+  - Apresentação dos Projetos para Comunidade

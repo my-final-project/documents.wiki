@@ -67,3 +67,72 @@
 8. **Portabilidade**: Capacidade de ser acessado de diferentes dispositivos, como computadores, tablets e smartphones.
 9. **Conformidade Legal**: Adesão às regulamentações locais e nacionais, especialmente em relação à proteção de dados.
 10. **Documentação**: Documentação completa e acessível para facilitar o uso e a manutenção do sistema.
+
+---
+
+### 1. **Animais CRUD (Create, Read, Update, Delete)**
+- **Cadastro de Animais:**
+  - Permitir a criação de registros de animais, incluindo detalhes como nome, espécie, raça, idade, peso, cor, histórico médico, e comportamento.
+  - Associar cada animal a um proprietário (cliente).
+- **Consulta de Animais:**
+  - Permitir a busca de animais por diferentes critérios, como nome, espécie, raça, ou proprietário.
+  - Exibir o perfil completo do animal, incluindo histórico de consultas, vacinas e tratamentos.
+- **Edição de Informações do Animal:**
+  - Permitir a atualização dos dados do animal, como mudanças de peso, novas condições de saúde, ou alteração no nome.
+- **Exclusão de Animais:**
+  - Permitir a exclusão do registro de um animal do sistema, com validação para evitar exclusões acidentais.
+  - Registrar o motivo da exclusão para histórico e auditoria.
+
+### 2. **Usuário CRUD (Create, Read, Update, Delete)**
+- **Cadastro de Usuários:**
+  - Permitir a criação de usuários no sistema, incluindo informações como nome, e-mail, telefone, função no sistema (ex.: administrador, recepcionista, veterinário), e senha.
+  - Opção de associar um usuário a uma filial específica do petshop (caso existam múltiplas filiais).
+- **Consulta de Usuários:**
+  - Permitir a busca de usuários por nome, função ou filial.
+  - Exibir o perfil do usuário, incluindo suas permissões e atividades recentes no sistema.
+- **Edição de Informações do Usuário:**
+  - Permitir a atualização de dados pessoais e profissionais, como mudanças de endereço, número de telefone, ou alteração na função dentro da empresa.
+  - Permitir a redefinição de senha.
+- **Exclusão de Usuários:**
+  - Permitir a desativação ou exclusão de usuários do sistema.
+  - Registro de motivo para a desativação/exclusão para auditoria.
+
+### 3. **Agendamento**
+- **Cadastro de Agendamentos:**
+  - Permitir a criação de agendamentos para serviços oferecidos, como consultas veterinárias, banhos, tosas, vacinas, entre outros.
+  - Associar o agendamento a um animal e a um cliente.
+  - Definir data, hora e duração estimada do serviço.
+- **Consulta de Agendamentos:**
+  - Permitir a visualização da agenda diária, semanal e mensal.
+  - Filtrar agendamentos por tipo de serviço, profissional responsável, ou cliente.
+  - Exibir detalhes do agendamento, incluindo status (confirmado, pendente, cancelado).
+- **Edição de Agendamentos:**
+  - Permitir a alteração de data, hora, ou detalhes do serviço agendado.
+  - Notificar automaticamente o cliente sobre as mudanças realizadas no agendamento.
+- **Cancelamento de Agendamentos:**
+  - Permitir o cancelamento de agendamentos, com registro do motivo.
+  - Notificar automaticamente o cliente e o profissional responsável sobre o cancelamento.
+
+### 4. **Controle de Acesso**
+- **Gestão de Perfis de Acesso:**
+  - Definir diferentes perfis de acesso (ex.: administrador, veterinário, recepcionista) com permissões específicas para cada funcionalidade do sistema.
+- **Associação de Usuários a Perfis:**
+  - Permitir a associação de usuários a perfis de acesso predefinidos.
+  - Possibilidade de customizar permissões para usuários específicos, se necessário.
+- **Restrição de Acesso a Funcionalidades:**
+  - Restringir o acesso a certas funcionalidades do sistema com base no perfil de acesso do usuário (ex.: apenas administradores podem excluir registros, enquanto recepcionistas podem apenas visualizar e editar).
+- **Logs de Acesso:**
+  - Manter um registro de todas as tentativas de acesso e atividades dos usuários no sistema, incluindo sucesso e falha de login, alterações realizadas, e acesso a dados sensíveis.
+
+### 5. **Autenticação e Autorização**
+- **Autenticação de Usuários:**
+  - Implementar login com e-mail e senha.
+  - Opção de autenticação em dois fatores (2FA) para aumentar a segurança.
+  - Permitir recuperação de senha através de e-mail.
+- **Autorização de Usuários:**
+  - Verificar permissões dos usuários após a autenticação para determinar acesso a funcionalidades e dados.
+  - Implementar sessões de usuário com tempo de expiração configurável.
+- **Gerenciamento de Sessões:**
+  - Possibilitar o encerramento manual de sessões ativas, seja pelo usuário ou pelo administrador.
+  - Notificar os usuários ao tentarem acessar recursos para os quais não têm permissão.
+

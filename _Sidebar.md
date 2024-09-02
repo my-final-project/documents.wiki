@@ -13,6 +13,8 @@
 4. [HISTÓRIAS DE USUÁRIO]()  
 5. [MODELAGEM DE DADOS]()  
 6. [ANALYTICS]()   
+7. [SPRINTS DETAILS](https://github.com/my-final-project/documents/wiki/Sprints-Details)
+8. [CHECK LIST]()
 
 [REFERÊNCIAS]()
 
